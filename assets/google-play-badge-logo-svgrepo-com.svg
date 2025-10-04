@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simplified Google Play badge: transparent background, triangle icon + text -->
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="48" viewBox="0 0 180 48">
+	<g fill="none" fill-rule="evenodd">
+		<!-- Play triangle -->
+		<polygon points="8,8 28,24 8,40" fill="#34A853" />
+		<polygon points="28,8 48,24 28,40" fill="#FBBC05" />
+		<polygon points="48,8 68,24 48,40" fill="#4285F4" />
+		<!-- Text -->
+		<text x="80" y="32" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Google Play</text>
+	</g>
+</svg>

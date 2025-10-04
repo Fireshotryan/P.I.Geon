@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="P.I.Geon — a pixel detective puzzle game by Filthy Basement Games. Solve mysteries across Natuwick City in this student-made retro-inspired title." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <title>P.I.Geon — A Pixel Detective Puzzle</title>
+  <!-- Professional fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#hero" aria-label="P.I.Geon home">
+          <img src="assets/silver.logo P.I.GEON.png" alt="P.I.Geon logo" class="logo-img" />
+          <div class="brand-meta">
+            <div class="studio">Filthy Basement Games</div>
+            <div class="tag">A student project — Puzzle / Detective</div>
+          </div>
+        </a>
+
+        <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open navigation">
+          <span class="hamburger"></span>
+        </button>
+
+        <nav id="primaryNav" class="site-nav" role="navigation">
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#download">Download</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+  <main id="main-content">
+      <section id="hero" class="hero">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <h1 class="game-title">P.I.Geon</h1>
+            <p class="subtitle">Play as Private Investigator Geon — a pigeon detective. Solve puzzles, chase clues across Natuwick City, and deliver justice from above.</p>
+            <div class="hero-ctas">
+              <button id="playTrailer" class="btn btn-primary" aria-haspopup="dialog" aria-controls="trailerModal">Play Trailer</button>
+            </div>
+            <p class="hero-sub">A short, atmospheric detective trailer — watch to uncover the mystery.</p>
+            <div class="hero-meta">
+            </div>
+          </div>
+
+          <div class="hero-media" style="position:relative">
+            <img src="assets/silver.logo P.I.GEON.png" alt="Game screenshot placeholder" />
+            <div class="scanlines"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <h2>About the game</h2>
+        <p>
+          P.I.Geon is a puzzle game where you play as Private Investigator Geon, a
+          prodigy of the Aviary School of Justice. Patrol Natuwick City, solve
+          mysteries, find the culprit, and deliver justice from above.
+        </p>
+
+        <div class="game-features">
+          <div class="feature">
+            <h3>Genre</h3>
+            <p>Puzzle</p>
+          </div>
+          <div class="feature">
+            <h3>Art style</h3>
+            <p>Pixel art made in Aseprite — retro vibes and clean UI elements.</p>
+          </div>
+          <div class="feature">
+            <h3>Narrative</h3>
+            <p>
+              You are Geon, a new recruit in the Pigeon Corps. Keep the city safe
+              and hunt down the culprits.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="gallery">
+        <h2>Gallery & Gameplay</h2>
+        <p>Snapshots from the game and short clips showcasing gameplay and pixel art.</p>
+        <div class="gallery-grid" role="list">
+          <button class="thumb" data-index="0" data-type="image" data-src="assets/gamesc.jpg" data-caption="Title screen & UI" aria-label="Open screenshot 1">
+            <img src="assets/gamesc.jpg" alt="Screenshot 1" loading="lazy" />
+          </button>
+          <button class="thumb" data-index="1" data-type="image" data-src="assets/screenshot-placeholder.svg" data-caption="City streets at dusk" aria-label="Open screenshot 2">
+            <img src="assets/screenshot-placeholder.svg" alt="Screenshot 2" loading="lazy" />
+          </button>
+          <button class="thumb" data-index="2" data-type="video" data-src="https://www.youtube.com/embed/VIDEO_ID?rel=0&autoplay=1" data-caption="Trailer clip" aria-label="Play gameplay clip">
+            <img src="assets/screenshot-placeholder.svg" alt="Gameplay clip preview" loading="lazy" />
+            <span class="play-overlay">▶</span>
+          </button>
+          <!-- add more thumbs as needed -->
+        </div>
+      </section>
+
+      <section id="download" class="download">
+        <h2>Download</h2>
+        <p>Available on itch.io and Google Play.</p>
+        <div class="download-buttons">
+          <a class="store-badge" href="https://filthybasement.itch.io/pigeon" target="_blank" rel="noopener noreferrer" aria-label="Download on itch.io">
+            <img src="assets/Itch.svg" alt="Download on itch.io" loading="lazy" />
+          </a>
+            <a class="store-badge store-play" href="#" target="_blank" rel="noopener noreferrer" aria-label="Download on Google Play">
+              <img src="assets/google-play-badge-logo-svgrepo-com.svg" alt="Download on Google Play" loading="lazy" />
+            </a>
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <h2>Connect with us</h2>
+        <div class="socials">
+          <a href="https://x.com/FilthyBasement_" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+          <a href="https://discord.com/invite/CzgsZfpzcs" target="_blank" rel="noopener noreferrer">Discord</a>
+          <a href="https://www.tiktok.com/@filthybasement" target="_blank" rel="noopener noreferrer">TikTok</a>
+          <a href="https://www.instagram.com/filthybasementgames" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <div class="studio-row">
+            <img src="assets/Logo light horizontal.png" alt="Filthy Basement logo" class="footer-logo" />
+            <div>
+              <div class="studio-name">Filthy Basement Games</div>
+              <div class="tagline">Student project — Pigeon detective puzzle</div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-right">
+          <div class="credits">© Filthy Basement Games</div>
+        </div>
+      </div>
+    </footer>
+
+    <div id="trailerModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="trailerTitle">
+      <div class="modal-content">
+        <h3 id="trailerTitle" class="visually-hidden">Trailer</h3>
+        <button id="closeModal" class="btn close">✕</button>
+        <div class="video-frame">(Trailer iframe or video would go here)</div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
