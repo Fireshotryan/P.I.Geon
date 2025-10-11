@@ -9,7 +9,13 @@ function closeLightbox(){
   modal.setAttribute('aria-hidden','true');
   const frame = modal.querySelector('.video-frame');
   if(frame){ 
-    // remove iframe src to ensure playback stops
+    // pause and remove video to ensure playback stops
+    const video = frame.querySelector('video');
+    if(video) {
+      video.pause();
+      video.currentTime = 0;
+    }
+    // remove iframe src to ensure playback stops (for other media types)
     const iframe = frame.querySelector('iframe');
     if(iframe) iframe.src = '';
     frame.innerHTML = '(Trailer iframe or video would go here)'; 
@@ -29,10 +35,10 @@ if(playBtn && modal){
     opener = playBtn;
     savedScrollY = window.scrollY || window.pageYOffset;
     document.body.style.overflow = 'hidden';
-    // inject trailer iframe for autoplay (replace VIDEO_ID with actual id)
+    // inject trailer video for autoplay using local video file
     const frame = modal.querySelector('.video-frame');
     if(frame){
-      frame.innerHTML = `<div class="modal-media-wrap"><iframe src="https://www.youtube.com/embed/VIDEO_ID?rel=0&autoplay=1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
+      frame.innerHTML = `<div class="modal-media-wrap"><video controls autoplay><source src="assets/P.I.GEON_trailer_v2.mp4" type="video/mp4">Your browser does not support the video tag.</video></div>`;
     }
     modal.setAttribute('aria-hidden','false');
     // focus management
@@ -124,7 +130,14 @@ function showItem(index){
   document.body.style.overflow = 'hidden';
   // inject media
   if(item.type === 'video'){
-    frame.innerHTML = `<div class="modal-media-wrap"><iframe src="${item.src}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
+    // Check if it's a local video file (mp4, webm, etc.) or external embed
+    if(item.src.includes('.mp4') || item.src.includes('.webm') || item.src.includes('.ogg')){
+      // Local video file - use HTML5 video element
+      frame.innerHTML = `<div class="modal-media-wrap"><video controls autoplay><source src="${item.src}" type="video/mp4">Your browser does not support the video tag.</video></div>`;
+    } else {
+      // External embed (YouTube, etc.) - use iframe
+      frame.innerHTML = `<div class="modal-media-wrap"><iframe src="${item.src}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
+    }
   } else {
     frame.innerHTML = `<div class="modal-media-wrap"><img src="${item.src}" alt="${item.caption || 'Gallery image'}" /></div>`;
   }
